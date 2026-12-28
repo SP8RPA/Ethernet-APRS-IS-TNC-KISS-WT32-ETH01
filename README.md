@@ -2,6 +2,8 @@
 
 ![Firmware](https://img.shields.io/badge/firmware-V4.3%20FINAL-blue) ![Platform](https://img.shields.io/badge/board-WT32--ETH01-informational) ![License](https://img.shields.io/badge/license-MIT-green)
 
+**[☕ Wesprzyj moje projekty na Ko-fi](https://ko-fi.com/sp8rpa)**
+
 Zmodyfikowana wersja projektu **[SQ2CPA APRS Ethernet iGate](https://github.com/SQ2CPA/APRS_Ethernet_IGate)** dla modułu **WT32-ETH01**. Bramkę można podłączyć do **dowolnego zgodnego urządzenia lub oprogramowania TNC KISS**, które udostępnia ramki AX.25 przez UART. Odebrane pakiety są przekazywane do **APRS-IS** przez przewodowy Ethernet RJ45. Nie jest wymagany konkretny model radia ani firmware TNC.
 
 **Oryginalny projekt i autor:** [SQ2CPA](https://github.com/SQ2CPA) (2024).  
